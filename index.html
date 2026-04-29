@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">Portfolio<span class="text-accent">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#" data-target="home" class="active nav-link">Home</a></li>
+            <li><a href="#" data-target="about" class="nav-link">About Me</a></li>
+            <li><a href="#" data-target="projects" class="nav-link">Projects</a></li>
+            <li><a href="#" data-target="education" class="nav-link">Education</a></li>
+            <li><a href="#" data-target="certifications" class="nav-link">Certifications</a></li>
+            <li><a href="#" data-target="contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="menu-toggle">
+            <i class="ph ph-list"></i>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="active">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h2>Hello, I'm</h2>
+                <h1>Supriya <span class="text-accent">.</span></h1>
+                <p>A passionate professional dedicated to creating impactful solutions. Welcome to my portfolio where design meets functionality.</p>
+                <div class="hero-btns">
+                    <a href="#" data-target="projects" class="btn btn-primary">View My Work</a>
+                    <a href="Black and white Greyscale Photo Student Resume.pdf" target="_blank" class="btn btn-outline">Download Resume</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="WhatsApp Image 2026-04-21 at 8.47.13 PM.jpeg" alt="Supriya's Profile Picture">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2>About <span class="text-accent">Me</span></h2>
+            <div class="grid" style="grid-template-columns: 1fr 1fr;">
+                <div class="about-text">
+                    <p style="color: var(--text-secondary); margin-bottom: 1.5rem; font-size: 1.1rem;">
+                        I am a dedicated and results-driven professional with a strong passion for continuous learning and problem-solving. My goal is to leverage my skills to contribute to innovative projects that make a difference.
+                    </p>
+                    <p style="color: var(--text-secondary); font-size: 1.1rem;">
+                        With a solid foundation in my field, I approach every challenge with creativity and an analytical mindset. I thrive in collaborative environments and am always eager to embrace new technologies and methodologies.
+                    </p>
+                </div>
+                <div class="skills-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                    <div class="card" style="padding: 1.5rem;">
+                        <i class="ph ph-code" style="font-size: 2rem; color: var(--accent-color); margin-bottom: 1rem; display: block;"></i>
+                        <h3>Technical Skills</h3>
+                        <p style="margin-bottom: 0;">HTML, CSS, JavaScript</p>
+                    </div>
+                    <div class="card" style="padding: 1.5rem;">
+                        <i class="ph ph-users" style="font-size: 2rem; color: var(--accent-color); margin-bottom: 1rem; display: block;"></i>
+                        <h3>Soft Skills</h3>
+                        <p style="margin-bottom: 0;">Communication, Teamwork</p>
+                    </div>
+                    <div class="card" style="padding: 1.5rem;">
+                        <i class="ph ph-lightbulb" style="font-size: 2rem; color: var(--accent-color); margin-bottom: 1rem; display: block;"></i>
+                        <h3>Problem Solving</h3>
+                        <p style="margin-bottom: 0;">Analytical thinking</p>
+                    </div>
+                    <div class="card" style="padding: 1.5rem;">
+                        <i class="ph ph-rocket-launch" style="font-size: 2rem; color: var(--accent-color); margin-bottom: 1rem; display: block;"></i>
+                        <h3>Adaptability</h3>
+                        <p style="margin-bottom: 0;">Fast learner</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <h2>My <span class="text-accent">Projects</span></h2>
+            <div class="grid">
+                <!-- Project 1 -->
+                <div class="card project-card">
+                    <div class="project-img">
+                        <i class="ph ph-laptop"></i>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span>Web Design</span>
+                            <span>UI/UX</span>
+                        </div>
+                        <h3>E-Commerce Interface</h3>
+                        <p>A modern and responsive frontend interface designed for an online retail store, focusing on user experience and clean aesthetics.</p>
+                        <a href="#" class="btn btn-outline" style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">View Details</a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="card project-card">
+                    <div class="project-img">
+                        <i class="ph ph-chart-line-up"></i>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span>Data Analysis</span>
+                        </div>
+                        <h3>Sales Dashboard</h3>
+                        <p>An interactive dashboard visualizing key performance indicators and sales metrics to assist in strategic decision making.</p>
+                        <a href="#" class="btn btn-outline" style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">View Details</a>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="card project-card">
+                    <div class="project-img">
+                        <i class="ph ph-device-mobile"></i>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span>Mobile App</span>
+                            <span>Concept</span>
+                        </div>
+                        <h3>Task Manager App</h3>
+                        <p>A conceptual mobile application design for task management, featuring a minimalistic interface and intuitive navigation.</p>
+                        <a href="#" class="btn btn-outline" style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <div class="container">
+            <h2>My <span class="text-accent">Education</span></h2>
+            <div class="timeline">
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <span class="timeline-date">2021 - 2025</span>
+                        <h3>Bachelor of Technology</h3>
+                        <p>University Name</p>
+                        <p style="color: var(--text-secondary); margin-top: 0.5rem;">Focused on core engineering principles, software development, and modern technological advancements.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <span class="timeline-date">2019 - 2021</span>
+                        <h3>Higher Secondary Education</h3>
+                        <p>School Name</p>
+                        <p style="color: var(--text-secondary); margin-top: 0.5rem;">Completed studies with a major in Science, building a strong foundation in mathematics and analytical thinking.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications">
+        <div class="container">
+            <h2>My <span class="text-accent">Certifications</span></h2>
+            <p style="color: var(--text-secondary); margin-bottom: 2rem; text-align: center; max-width: 600px; margin-inline: auto;">
+                A collection of professional certifications and achievements. Click on any certificate to view the credentials.
+            </p>
+            <div class="grid">
+                <!-- Cert 1 Placeholder -->
+                <div class="card" style="text-align: center; padding: 3rem 2rem;">
+                    <i class="ph ph-certificate" style="font-size: 4rem; color: var(--accent-color); margin-bottom: 1rem; display: block;"></i>
+                    <h3>Web Development Basics</h3>
+                    <p>Issued by Example Org</p>
+                    <span style="color: var(--text-secondary); font-size: 0.9rem;">Issued: Jan 2024</span>
+                </div>
+                <!-- Cert 2 Placeholder -->
+                <div class="card" style="text-align: center; padding: 3rem 2rem;">
+                    <i class="ph ph-medal" style="font-size: 4rem; color: var(--accent-color); margin-bottom: 1rem; display: block;"></i>
+                    <h3>Advanced JavaScript</h3>
+                    <p>Issued by Example Org</p>
+                    <span style="color: var(--text-secondary); font-size: 0.9rem;">Issued: Mar 2024</span>
+                </div>
+                <!-- Cert 3 Placeholder -->
+                <div class="card" style="text-align: center; padding: 3rem 2rem;">
+                    <i class="ph ph-seal-check" style="font-size: 4rem; color: var(--accent-color); margin-bottom: 1rem; display: block;"></i>
+                    <h3>UI/UX Fundamentals</h3>
+                    <p>Issued by Example Org</p>
+                    <span style="color: var(--text-secondary); font-size: 0.9rem;">Issued: May 2024</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2>Get In <span class="text-accent">Touch</span></h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Let's work together!</h3>
+                    <p>I'm currently available for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="ph ph-envelope-simple"></i></div>
+                            <div>
+                                <h4 style="margin-bottom: 0.2rem;">Email</h4>
+                                <a href="mailto:supriya@example.com" style="color: var(--text-secondary); transition: color var(--transition-speed);">supriya@example.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="ph ph-map-pin"></i></div>
+                            <div>
+                                <h4 style="margin-bottom: 0.2rem;">Location</h4>
+                                <span style="color: var(--text-secondary);">City, Country</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="ph ph-linkedin-logo"></i></div>
+                            <div>
+                                <h4 style="margin-bottom: 0.2rem;">LinkedIn</h4>
+                                <a href="#" style="color: var(--text-secondary); transition: color var(--transition-speed);">linkedin.com/in/supriya</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" class="form-control" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" class="form-control" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" class="form-control" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea class="form-control" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Supriya. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
